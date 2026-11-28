@@ -1,0 +1,45 @@
+name: Validate and deploy portfolio
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t portfolio:test .
+      - name: Smoke test
+        run: |
+          docker run -d --name portfolio -p 8080:80 portfolio:test
+          curl --retry 10 --retry-connrefused --fail http://localhost:8080/healthz
+          curl --fail http://localhost:8080/ | grep 'Aravinthraj'
+          curl --fail http://localhost:8080/assets/style.css -o /dev/null
+          curl --fail http://localhost:8080/assets/profile.jpeg -o /dev/null
+          curl --fail http://localhost:8080/resume/resume.pdf -o /dev/null
+      - name: Prepare static site
+        if: github.event_name != 'pull_request'
+        run: |
+          mkdir site
+          cp -r index.html assets resume site/
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: site
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
