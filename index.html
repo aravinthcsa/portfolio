@@ -1,249 +1,1208 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Aravinthraj S — RHCSA-certified DevOps Engineer in Chennai, specializing in AWS, CI/CD and Linux infrastructure."><title>Aravinthraj S | DevOps Engineer</title><link rel="stylesheet" href="assets/style.css"><script src="assets/main.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#home">&lt; AS /&gt;</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><div id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div><a class="nav-resume" href="resume/resume.pdf">Resume ↗</a></nav></header><main id="main"><section class="hero wrap" id="home"><div><p class="eyebrow"><span class="dot"></span> CHENNAI, INDIA · OPEN TO OPPORTUNITIES</p><h1>Aravinthraj S<span>DevOps Engineer.</span></h1><p class="lead">Building reliable cloud infrastructure, automating deployments and keeping production systems running.</p><div class="actions"><a class="primary" href="#projects">Explore my work →</a><a class="secondary" href="resume/resume.pdf" download>Download resume ↓</a></div><div class="social"><a href="https://github.com/aravinthcsa">GitHub ↗</a><a href="https://www.linkedin.com/in/aravinthraj-s-542314382/">LinkedIn ↗</a></div>
-<figure class="pipeline" aria-labelledby="pipeline-title">
-  <div class="pipeline-heading">
-    <figcaption id="pipeline-title">Cloud deployment pipeline</figcaption>
-    <button type="button" class="pipeline-replay" hidden aria-label="Replay deployment animation"><span aria-hidden="true">&#8635;</span> Replay</button>
-  </div>
-  <ol class="pipeline-stages">
-    <li>
-      <span class="pipeline-node"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 9v14m0-4c8 0 12-3 12-10"/><circle cx="10" cy="7" r="3"/><circle cx="10" cy="25" r="3"/><circle cx="22" cy="7" r="3"/></svg></span>
-      <strong>Commit</strong><small>Git</small>
-    </li>
-    <li>
-      <span class="pipeline-node"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="4"/><path d="m8 12 4 4-4 4m8 0h6"/></svg></span>
-      <strong>Build</strong><small>Jenkins</small>
-    </li>
-    <li>
-      <span class="pipeline-node"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 12 6v14l-12 6-12-6V9Zm0 26V15M4 9l12 6 12-6M10 6l12 6"/></svg></span>
-      <strong>Package</strong><small>Docker</small>
-    </li>
-    <li>
-      <span class="pipeline-node"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 24H8a6 6 0 0 1-1-12 9 9 0 0 1 17-1 6.5 6.5 0 0 1 1 13h-2M16 26V14m-5 5 5-5 5 5"/></svg></span>
-      <strong>Deploy</strong><small>AWS ECS</small>
-    </li>
-  </ol>
-</figure>
-</div><div class="hero-visual"><figure class="profile-card"><img src="assets/profile.jpeg" alt="Professional profile portrait" width="1148" height="1312" fetchpriority="high"><figcaption><span class="dot"></span> RHCSA Certified · DevOps Engineer</figcaption></figure><div class="terminal"><div class="terminal-head"><i></i><i></i><i></i><span>engineer@portfolio: ~</span></div><pre><span class="cli-block" style="--start: 120ms; --typing-time: 510ms; --letters: 6"><span class="cli-entry">$</span> <span class="cli-command">whoami</span>
-<span class="cli-output">aravinthraj — devops engineer</span></span>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Aravinthraj S — RHCSA-certified DevOps Engineer in Chennai, specializing in AWS, CI/CD and Linux infrastructure."
+    />
+    <title>Aravinthraj S | DevOps Engineer</title>
+    <meta name="theme-color" content="#060b16" />
+    <meta property="og:title" content="Aravinthraj S | DevOps Engineer" />
+    <meta
+      property="og:description"
+      content="Explore AWS and Linux projects, Kubernetes workflows and an interactive GitOps deployment demo."
+    />
+    <link rel="icon" href="assets/mark.svg" />
 
-<span class="cli-block" style="--start: 1080ms; --typing-time: 1275ms; --letters: 17"><span class="cli-entry">$</span> <span class="cli-command">cat expertise.yml</span>
-<span class="cli-output">cloud: AWS
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/demos.css" />
+    <script defer src="assets/lab.js"></script>
+    <script defer src="assets/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="#home"
+          ><img
+            src="assets/mark.svg"
+            width="38"
+            height="38"
+            alt=""
+          />Aravinthraj<span>.dev</span></a
+        >
+        <button
+          id="menu"
+          aria-expanded="false"
+          aria-controls="links"
+          aria-label="Toggle navigation"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
+        <div id="links">
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#skills">Skills</a><a href="#experience">Experience</a
+          ><a href="#projects">Projects</a><a href="#gitops">GitOps</a
+          ><a href="#contact">Contact</a>
+        </div>
+        <button id="theme" aria-label="Switch theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"
+            /></svg
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z" />
+          </svg>
+        </button>
+        <a class="nav-resume secondary" href="resume/resume.pdf"
+          >Resume
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 18 18 6M6 6h12v12" /></svg
+        ></a>
+      </nav>
+    </header>
+    <main id="main">
+      <section id="home">
+        <div class="wrap hero">
+          <div class="intro">
+            <p class="available">
+              <span class="dot"></span>Open to opportunities
+            </p>
+            <h1>Aravinthraj S<span>DevOps Engineer</span></h1>
+            <p class="lead">
+              I build reliable AWS infrastructure, automate deployments and keep
+              production systems running.
+            </p>
+            <div class="actions">
+              <a class="primary" href="#projects"
+                >View projects
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg></a
+              ><a class="secondary" href="resume/resume.pdf" download
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg
+                >Download resume</a
+              >
+            </div>
+            <div class="social">
+              <a href="https://github.com/aravinthcsa"
+                ><img src="assets/icons/github.svg" alt="GitHub" /></a
+              ><a href="https://www.linkedin.com/in/aravinthraj-s-542314382/"
+                ><img src="assets/icons/linkedin.svg" alt="LinkedIn" /></a
+              ><a
+                href="mailto:aravinthrajcsa@gmail.com"
+                aria-label="Email Aravinthraj"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 5h20v14H2zM2 6l10 7 10-7" /></svg></a
+              ><span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"
+                  /></svg
+                >Chennai, India</span
+              >
+            </div>
+          </div>
+          <div class="scene" aria-label="Explore cloud tools" role="group">
+            <div class="art">
+              <img src="assets/cloud.svg" alt="" class="cloud" />
+              <a href="#skills" data-skill="Cloud (AWS)"
+                ><img src="assets/icons/aws.svg" alt="AWS" /></a
+              ><a href="#skills" data-skill="Docker"
+                ><img src="assets/icons/docker.svg" alt="Docker" /></a
+              ><a href="#skills" data-skill="Terraform"
+                ><img src="assets/icons/terraform.svg" alt="Terraform" /></a
+              ><a href="#skills" data-skill="GitHub"
+                ><img src="assets/icons/github.svg" alt="GitHub"
+              /></a>
+              <a
+                href="#gitops"
+                class="wheel"
+                aria-label="Explore Kubernetes deployment"
+                ><img src="assets/icons/kubernetes.svg" alt=""
+              /></a>
+            </div>
+          </div>
+        </div>
+        <div class="metrics wrap">
+          <div>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7h18v14H3zM8 7V4h8v3M3 12q9 4 18 0M12 13v3" /></svg
+            ><strong>2.7</strong><span>Years in IT</span>
+          </div>
+          <div>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 3h18v7H3zM3 14h18v7H3zM7 6.5h.1M7 17.5h.1" /></svg
+            ><strong>20+</strong><span>Linux servers administered</span>
+          </div>
+          <div>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M19 9a7 7 0 1 1-14 0 7 7 0 0 1 14 0M7 14l-1 8 6-3 6 3-1-8M9 9l2 2 4-4"
+              /></svg
+            ><strong>RHCSA</strong><span>Red Hat certified</span>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section" id="about">
+        <div class="bio">
+          <img
+            class="portrait"
+            src="assets/profile.jpeg"
+            alt="Aravinthraj S"
+            loading="lazy"
+          />
+          <div>
+            <p class="eyebrow">01 / ABOUT</p>
+            <h2>About me</h2>
+            <p class="lead narrow">
+              I manage AWS infrastructure, automate releases and troubleshoot
+              production systems. My background in networking and Linux helps me
+              trace problems from DNS and load balancers to containers and
+              application logs. My hands-on projects include Kubernetes and
+              Amazon EKS.
+            </p>
+          </div>
+        </div>
+        <div class="terminal">
+          <div class="terminal-head">
+            <i></i><i></i><i></i><span>engineer@portfolio: ~</span>
+          </div>
+          <pre tabindex="0" aria-label="Simulated DevOps command transcript">
+$ whoami
+aravinthraj — devops engineer
+
+$ cat expertise.yml
+cloud: AWS
 automation: Terraform, Ansible
-ci_cd: Jenkins, GitHub
-containers: Docker, ECS
+ci_cd: Jenkins, GitHub Actions
+containers: Docker, ECS, Kubernetes
 monitoring: Prometheus, Grafana
-certification: RHCSA</span></span>
+certification: RHCSA
 
-<span class="cli-entry" style="--start: 2680ms">$ <b class="cursor">_</b></span></pre></div></div></section><div class="metrics wrap"><div><strong>2+</strong><span>Years in IT</span></div><div><strong>20+</strong><span>Linux servers administered</span></div><div><strong>RHCSA</strong><span>Red Hat certified</span></div></div><section class="wrap section" id="about"><div><p class="eyebrow">01 / ABOUT</p><h2>Infrastructure with purpose.</h2><p class="lead narrow">I am a DevOps Engineer with experience in AWS cloud infrastructure, CI/CD automation, infrastructure as code and Linux administration. My background in networking and production support helps me troubleshoot across the full application stack. I am developing my Kubernetes and Amazon EKS expertise.</p></div>
-<figure class="traffic-demo" aria-labelledby="traffic-title">
-  <figcaption id="traffic-title">Load balancer demo</figcaption>
-  <svg class="traffic-map" viewBox="0 0 420 146" role="img" aria-label="A client sends requests through a load balancer to two EC2 instances in round-robin order.">
-    <defs>
-      <path id="traffic-a" pathLength="100" d="M43 72H219C250 72 250 35 282 35H355"/>
-      <path id="traffic-b" pathLength="100" d="M43 72H219C250 72 250 109 282 109H355"/>
-    </defs>
-    <g class="traffic-wires">
-      <use href="#traffic-a"/><use href="#traffic-b"/>
-    </g>
-    <g class="traffic-signals">
-      <use href="#traffic-a"/><use href="#traffic-b"/>
-    </g>
-    <g class="traffic-device">
-      <rect x="23" y="55" width="40" height="32" rx="6"/>
-      <path d="m31 64 6 6-6 6m10 0h10"/>
-      <rect x="157" y="50" width="44" height="44" rx="10"/>
-      <path d="M166 72h8c5 0 5-9 10-9h8m-18 9c5 0 5 9 10 9h8"/>
-    </g>
-    <text x="43" y="109">Client</text><text x="179" y="115">Load balancer</text>
-    <g class="traffic-server">
-      <rect x="320" y="17" width="78" height="36" rx="7"/>
-      <circle cx="333" cy="35" r="3"/><text x="364" y="40">EC2 A</text>
-    </g>
-    <g class="traffic-server">
-      <rect x="320" y="91" width="78" height="36" rx="7"/>
-      <circle cx="333" cy="109" r="3"/><text x="364" y="114">EC2 B</text>
-    </g>
-  </svg>
-  <div class="traffic-controls">
-    <button type="button" hidden>Send request <span aria-hidden="true">&#8594;</span></button>
-    <span class="traffic-status" role="status">Round-robin routing</span>
-  </div>
-</figure>
-</section><section class="wrap section section-with-intro" id="skills">
-  <div class="section-intro">
-    <p class="eyebrow">02 / TOOLKIT</p><h2>Technical skills</h2>
-    <div class="skill-filter" hidden>
-      <label for="skill-query">Filter skills</label>
-      <input type="search" id="skill-query" placeholder="Try Helm or Linux" aria-controls="skill-results skill-preview">
-      <span class="skill-count" role="status"></span>
-      <div class="skill-preview" id="skill-preview" hidden>
-        <label class="skill-picker" hidden>Choose a matching skill
-          <select></select>
-        </label>
-        <h3></h3>
-        <p></p>
-        <ol class="skill-steps" aria-label="Example workflow"></ol>
-      </div>
-    </div>
-  </div>
-  <div>
-<div class="grid" id="skill-results">
-  <article>
-    <div class="skill-heading">
-      <h3>Cloud (AWS)</h3>
-      <svg class="skill-diagram" viewBox="0 0 100 44" aria-hidden="true" focusable="false">
-        <path class="skill-outline" d="M26 34a9 9 0 0 1-2-18 13 13 0 0 1 24-5 9 9 0 0 1 9 8"/>
-        <path class="skill-trace" pathLength="1" d="M25 34h25q9 0 15-9l10-13h12"/>
-        <circle class="skill-light late" cx="89" cy="12" r="3"/>
-      </svg>
-    </div>
-    <ul class="skill-tools">
-      <li data-use="Run an application on a virtual server in AWS." data-steps="Choose an image|Launch an instance|Run the application">EC2</li>
-      <li data-use="Keep application data on a block volume attached to an EC2 instance." data-steps="Create a volume|Attach it to EC2|Write data">EBS</li>
-      <li data-use="Start new EC2 instances from a reusable operating system and software image." data-steps="Prepare an instance|Create an image|Launch a copy">AMI</li>
-      <li data-use="Give cloud resources their own network with subnets and routes." data-steps="Define an IP range|Create subnets|Route traffic">VPC</li>
-      <li data-use="Give a workload permission to read only the S3 objects it needs." data-steps="Assume a role|Evaluate its policy|Allow the read">IAM</li>
-      <li data-use="Store an object in a bucket and retrieve it by its key." data-steps="Choose a bucket|Upload an object|Read it by key">S3</li>
-      <li data-use="Store versioned container images for later deployment." data-steps="Build an image|Push to a registry|Pull for deployment">ECR</li>
-      <li data-use="Keep the requested number of container tasks running." data-steps="Define a task|Start a service|Replace failed tasks">ECS</li>
-      <li data-use="Run a function when a new object arrives in S3." data-steps="Upload an object|Invoke the function|Process the object">Lambda</li>
-      <li data-use="Route an incoming API request to a backend and return its response." data-steps="Receive a request|Invoke the backend|Return a response">API Gateway</li>
-      <li data-use="Serve cached content from an edge location near the visitor." data-steps="Request an asset|Find an edge copy|Serve the asset">CloudFront</li>
-      <li data-use="Direct a domain lookup to the endpoint configured in its DNS record." data-steps="Look up a domain|Read its DNS record|Return the endpoint">Route 53</li>
-      <li data-use="Keep a stable public IPv4 address when moving a service to another instance." data-steps="Allocate an address|Associate it|Reassign when needed">Elastic IP</li>
-      <li data-use="Route an HTTP request to a healthy application target." data-steps="Receive a request|Match a listener rule|Forward to a target">ALB</li>
-      <li data-use="Add or remove EC2 instances as demand changes." data-steps="Observe demand|Apply a scaling policy|Adjust capacity">Auto Scaling</li>
-    </ul>
-  </article>
-  <article>
-    <div class="skill-heading">
-      <h3>CI/CD &amp; IaC</h3>
-      <svg class="skill-diagram" viewBox="0 0 100 44" aria-hidden="true" focusable="false">
-        <path class="skill-wire" d="M14 22h71"/>
-        <path class="skill-trace" pathLength="1" d="M14 22h71"/>
-        <g class="skill-outline"><circle cx="14" cy="22" r="6"/><circle cx="50" cy="22" r="6"/><circle cx="85" cy="22" r="7"/></g>
-        <path class="skill-trace late" pathLength="1" d="m81 22 3 3 5-6"/>
-      </svg>
-    </div>
-    <ul class="skill-tools">
-      <li data-use="Run build and test stages after a code change." data-steps="Receive a commit|Build the project|Run tests">Jenkins</li>
-      <li data-use="Record a version of your changes in the local repository." data-steps="Edit files|Stage changes|Create a commit">Git</li>
-      <li data-use="Review a proposed code change before merging it." data-steps="Push a branch|Review a pull request|Merge changes">GitHub</li>
-      <li data-use="Turn infrastructure configuration into cloud resources." data-steps="Describe resources|Review the plan|Apply changes">Terraform</li>
-      <li data-use="Apply a repeatable configuration to a group of hosts." data-steps="Select hosts|Run a playbook|Configure services">Ansible</li>
-    </ul>
-  </article>
-  <article>
-    <div class="skill-heading">
-      <h3>Containers &amp; Orchestration</h3>
-      <svg class="skill-diagram" viewBox="0 0 100 44" aria-hidden="true" focusable="false">
-        <path class="skill-wire" d="M12 37h76"/>
-        <g class="skill-unit"><rect x="20" y="22" width="27" height="13" rx="2"/><path d="M26 26v5m6-5v5m6-5v5"/></g>
-        <g class="skill-unit next"><rect x="51" y="22" width="27" height="13" rx="2"/><path d="M57 26v5m6-5v5m6-5v5"/></g>
-        <g class="skill-unit late"><rect x="35" y="6" width="27" height="13" rx="2"/><path d="M41 10v5m6-5v5m6-5v5"/></g>
-      </svg>
-    </div>
-    <ul class="skill-tools">
-      <li data-use="Run an application and its dependencies in an isolated container." data-steps="Build an image|Start a container|Serve the application">Docker</li>
-      <li data-use="Start an application and its supporting services together." data-steps="Define services|Create the network|Start containers">Docker Compose</li>
-      <li data-use="Describe how to build a reusable container image." data-steps="Choose a base image|Add files and dependencies|Set the start command">Dockerfile</li>
-      <li data-use="Keep application replicas running across cluster nodes." data-steps="Declare a deployment|Schedule pods|Replace failed pods">Kubernetes</li>
-      <li data-use="Provision a Kubernetes cluster from a saved configuration." data-steps="Describe the cluster|Provision nodes|Validate the cluster">kOps</li>
-      <li data-use="Ask the Kubernetes API for the current state of application pods." data-steps="Select a context|Request pod status|Read the results">kubectl</li>
-      <li data-use="Install an application on Kubernetes using a reusable chart." data-steps="Choose a chart|Apply your values|Install the release">Helm</li>
-      <li data-use="Grant a Kubernetes user or service account a specific set of actions." data-steps="Define a role|Bind it to an identity|Authorize a request">RBAC</li>
-      <li data-use="Run Kubernetes workloads with an AWS-managed control plane." data-steps="Create a cluster|Connect compute|Schedule workloads">Amazon EKS (working knowledge)</li>
-    </ul>
-  </article>
-  <article>
-    <div class="skill-heading">
-      <h3>Monitoring</h3>
-      <svg class="skill-diagram" viewBox="0 0 100 44" aria-hidden="true" focusable="false">
-        <path class="skill-wire" d="M8 10h84M8 22h84M8 34h84M23 6v32m27-32v32m27-32v32"/>
-        <path class="skill-trace" pathLength="1" d="M8 26h16l6-7 6 10 9-22 9 29 8-15 5 5h21"/>
-        <circle class="skill-light late" cx="90" cy="26" r="2.8"/>
-      </svg>
-    </div>
-    <ul class="skill-tools">
-      <li data-use="Collect time-series metrics from an application endpoint." data-steps="Scrape metrics|Store samples|Query a time series">Prometheus</li>
-      <li data-use="Turn a metrics query into a dashboard panel." data-steps="Connect a data source|Query metrics|Draw the panel">Grafana</li>
-      <li data-use="Group related alerts and send a notification to the right team." data-steps="Receive alerts|Group and route them|Notify the team">Alertmanager</li>
-      <li data-use="Expose host metrics for collection by Prometheus." data-steps="Read CPU and disk stats|Expose metrics|Prometheus scrapes">Node Exporter</li>
-      <li data-use="Check whether an endpoint responds from the outside." data-steps="Probe an endpoint|Measure the response|Expose probe metrics">Blackbox Exporter</li>
-      <li data-use="Alert when an AWS resource metric crosses a threshold." data-steps="Collect a metric|Evaluate an alarm|Notify the operator">CloudWatch</li>
-    </ul>
-  </article>
-  <article>
-    <div class="skill-heading">
-      <h3>Linux</h3>
-      <svg class="skill-diagram" viewBox="0 0 100 44" aria-hidden="true" focusable="false">
-        <rect class="skill-outline" x="14" y="4" width="72" height="36" rx="5"/>
-        <path class="skill-wire" d="M14 13h72"/>
-        <path class="skill-trace" pathLength="1" d="m23 20 6 5-6 5"/>
-        <path class="skill-trace next" pathLength="1" d="M36 26h10m4 0h8m4 0h7"/>
-        <path class="skill-cursor" d="M74 21v10"/>
-      </svg>
-    </div>
-    <ul class="skill-tools">
-      <li data-use="Host a web application on an Ubuntu server." data-steps="Install packages|Configure the service|Run the application">Ubuntu</li>
-      <li data-use="Manage an enterprise Linux service on Red Hat Enterprise Linux." data-steps="Install an RPM package|Configure the service|Check its status">RHEL</li>
-      <li data-use="Operate services on an RPM-based Linux system." data-steps="Install software|Start a service|Inspect its logs">CentOS</li>
-      <li data-use="Set up a Linux desktop for development work." data-steps="Install tools|Configure the workspace|Run the project">Linux Mint</li>
-      <li data-use="Allocate disk capacity to a logical volume that can grow." data-steps="Prepare storage|Create a volume group|Allocate a logical volume">LVM</li>
-      <li data-use="Open an encrypted session to administer a remote server." data-steps="Connect to a host|Authenticate|Open a remote shell">SSH</li>
-      <li data-use="Manage a service and inspect its runtime state." data-steps="Load the unit|Start the service|Check its status">systemd</li>
-      <li data-use="Run a maintenance script on a recurring schedule." data-steps="Set a schedule|Trigger the job|Run the script">Cron</li>
-      <li data-use="Synchronize changed files between two locations." data-steps="Compare files|Transfer changes|Update the destination">rsync</li>
-      <li data-use="Recover a usable copy of data after a loss." data-steps="Create a backup|Restore the data|Verify the restored copy">Backup and restore</li>
-      <li data-use="Prepare a Linux system with accounts and the software they need." data-steps="Create an account|Assign permissions|Install packages">User and package management</li>
-    </ul>
-  </article>
-  <article>
-    <div class="skill-heading">
-      <h3>Networking &amp; Security</h3>
-      <svg class="skill-diagram" viewBox="0 0 100 44" aria-hidden="true" focusable="false">
-        <path class="skill-wire" d="M8 22h27m30 0h27"/>
-        <path class="skill-trace" pathLength="1" d="M8 22h27"/>
-        <path class="skill-outline" d="m50 5 14 5v10c0 8-6 15-14 19-8-4-14-11-14-19V10Z"/>
-        <path class="skill-trace next" pathLength="1" d="m43 21 5 5 9-10"/>
-        <path class="skill-trace late" pathLength="1" d="M65 22h26"/>
-      </svg>
-    </div>
-    <ul class="skill-tools">
-      <li data-use="Deliver an ordered stream of bytes between two network endpoints." data-steps="Establish a connection|Exchange segments|Reassemble the stream">TCP/IP</li>
-      <li data-use="Resolve a hostname to an IP address before connecting." data-steps="Query a resolver|Find the record|Return the IP address">DNS</li>
-      <li data-use="Fetch a web resource using a request and response." data-steps="Request a URL|Process the request|Return the resource">HTTP/HTTPS</li>
-      <li data-use="Translate a private source address for an outbound connection." data-steps="Receive a packet|Translate its address|Forward the packet">NAT</li>
-      <li data-use="Forward a packet toward its destination network." data-steps="Read the destination|Look up the route|Forward to the next hop">Routing</li>
-      <li data-use="Carry traffic between trusted peers through an encrypted tunnel." data-steps="Identify the peer|Encrypt the packet|Deliver through the tunnel">WireGuard VPN</li>
-      <li data-use="Protect a web connection with an authenticated, encrypted session." data-steps="Negotiate TLS|Verify the certificate|Exchange encrypted data">SSL/TLS</li>
-      <li data-use="Apply Linux firewall rules to packets passing through a chain." data-steps="Receive a packet|Match a chain rule|Accept or drop">iptables</li>
-      <li data-use="Manage host firewall access using zones and allowed services." data-steps="Choose a zone|Allow a service|Apply the policy">firewalld</li>
-      <li data-use="Control connections to an AWS network interface with stateful rules." data-steps="Receive a connection|Check allowed traffic|Permit a matching flow">Security Groups</li>
-      <li data-use="Filter traffic at an AWS subnet boundary using ordered rules." data-steps="Cross a subnet boundary|Match the first rule|Allow or deny">Network ACLs</li>
-    </ul>
-  </article>
-  <article>
-    <div class="skill-heading">
-      <h3>Web &amp; Scripting</h3>
-      <svg class="skill-diagram" viewBox="0 0 100 44" aria-hidden="true" focusable="false">
-        <rect class="skill-outline" x="11" y="4" width="78" height="36" rx="5"/>
-        <path class="skill-wire" d="M11 13h78m-70-5h2m4 0h2"/>
-        <path class="skill-trace" pathLength="1" d="m38 20-7 6 7 6"/>
-        <path class="skill-trace next" pathLength="1" d="m54 18-6 15"/>
-        <path class="skill-trace late" pathLength="1" d="m61 20 7 6-7 6"/>
-      </svg>
-    </div>
-    <ul class="skill-tools">
-      <li data-use="Forward a web request to an application as a reverse proxy." data-steps="Accept a request|Proxy to the app|Return its response">Nginx</li>
-      <li data-use="Serve a website using a configured virtual host." data-steps="Receive a request|Select a virtual host|Serve the content">Apache</li>
-      <li data-use="Run a Java web application and serve its HTTP responses." data-steps="Deploy the application|Handle a servlet request|Return a response">Tomcat</li>
-      <li data-use="Automate a repeatable command-line task with a shell script." data-steps="Read input|Run commands|Report the result">Bash</li>
-      <li data-use="Express Jenkins pipeline stages in a Groovy-based Jenkinsfile." data-steps="Define stages|Run pipeline steps|Report the build result">Groovy</li>
-      <li data-use="Use a small script to summarize a log file." data-steps="Read log lines|Count matching entries|Print a summary">Python (basic)</li>
-    </ul>
-  </article>
-</div>
-<p class="skill-empty" hidden>Try a different tool or category.</p>
-  </div>
-</section><section class="wrap section" id="experience"><p class="eyebrow">03 / CAREER</p><h2>Professional experience</h2><div class="timeline"><article><p class="eyebrow">AUG 2025 — PRESENT</p><h3>Consultant – DevOps Engineer</h3><p class="company">Resonance Group LLP · Chennai</p><ul><li>Provision AWS infrastructure using Terraform and Ansible.</li><li>Design Jenkins pipelines and deploy Docker applications.</li><li>Configure Nginx, ALB and infrastructure monitoring.</li><li>Support production releases, troubleshooting and maintenance.</li></ul></article><article><p class="eyebrow">MAY 2024 — JUL 2025</p><h3>Network Engineer</h3><p class="company">Pace Automation Ltd · Chennai</p><ul><li>Administered 20+ production Linux servers.</li><li>Automated administration using shell scripts, Cron and rsync.</li><li>Supported Jenkins, Docker, GitHub and AWS EC2 infrastructure.</li><li>Maintained web servers, networking, backups and security.</li></ul></article></div></section><section class="wrap section section-with-intro" id="projects"><div class="section-intro"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects</h2><p class="muted">Professional project summaries; proprietary source code is not published.</p></div><div class="grid projects"><article><span class="tag">PROFESSIONAL</span><h3>AI Chatbot & Automation Platform</h3><ol class="service-path" aria-label="Build and deployment"><li data-use="Run build and test stages after a code change." data-steps="Receive a commit|Build the project|Run tests">Jenkins</li><li data-use="Run an application and its dependencies in an isolated container." data-steps="Build an image|Start a container|Serve the application">Docker</li><li data-use="Run an application on a virtual server in AWS." data-steps="Choose an image|Launch an instance|Run the application">EC2</li></ol><p>Automated builds and deployments, deployed containers on EC2, configured Nginx and ALB, and supported production releases.</p><div class="chips">AWS · Jenkins · Docker · Nginx · ALB</div></article><article><span class="tag">PROFESSIONAL</span><h3>Legal Services Platform</h3><ol class="service-path" aria-label="Serverless request path"><li>Client</li><li data-use="Route an incoming API request to a backend and return its response." data-steps="Receive a request|Invoke the backend|Return a response">API Gateway</li><li data-use="Run a function when a new object arrives in S3." data-steps="Upload an object|Invoke the function|Process the object">Lambda</li></ol><p>Automated application deployments and supported serverless infrastructure, content delivery and production troubleshooting.</p><div class="chips">Lambda · API Gateway · S3 · CloudFront</div></article><article><span class="tag">PROFESSIONAL</span><h3>AI Education Platforms</h3><ol class="service-path" aria-label="Deployment workflow"><li data-use="Run build and test stages after a code change." data-steps="Receive a commit|Build the project|Run tests">Jenkins</li><li data-use="Run an application and its dependencies in an isolated container." data-steps="Build an image|Start a container|Serve the application">Docker</li><li>AWS</li></ol><p>Provisioned AWS infrastructure with Terraform and automated deployments using Jenkins, Docker and Ansible.</p><div class="chips">Terraform · Ansible · AWS · Jenkins</div></article><article><span class="tag">PERSONAL / STARTER PROJECT</span><h3>DevOps Portfolio</h3><ol class="service-path" aria-label="Portfolio publishing workflow"><li data-use="Review a proposed code change before merging it." data-steps="Push a branch|Review a pull request|Merge changes">GitHub</li><li>Actions</li><li>Pages</li></ol><p>A responsive static website with Docker, Nginx and a GitHub Actions workflow for build validation and GitHub Pages deployment.</p><div class="chips">HTML · CSS · JavaScript · Docker · CI/CD</div><a href="https://github.com/aravinthcsa">GitHub profile ↗</a></article></div></section><section class="wrap section" id="credentials"><p class="eyebrow">05 / CREDENTIALS</p><h2>Certification & education</h2><div class="grid two"><article><span class="tag">RED HAT</span><h3>Red Hat Certified System Administrator</h3><p>RHCSA · Valid until April 2027</p></article><article><h3>B.E. Mechanical Engineering</h3><p>AVS Engineering College, Salem · Anna University affiliation · 2013–2017</p></article></div></section><section class="wrap section contact" id="contact"><p class="eyebrow">06 / CONTACT</p><h2>Let's build something reliable.</h2><p>Open to DevOps, AWS Cloud and Cloud Infrastructure Engineer opportunities.</p><div class="actions"><a class="primary" href="mailto:aravinthrajcsa@gmail.com">Email me ↗</a><a class="secondary" href="https://www.linkedin.com/in/aravinthraj-s-542314382/">Connect on LinkedIn ↗</a><button class="secondary" id="copy">Copy email</button></div><p id="status" role="status"></p></section></main><footer class="wrap">© <span id="year">2026</span> Aravinthraj S <a href="#home">Back to top ↑</a></footer></body></html>
+$ git branch --show-current
+main
+
+$ git status -sb
+## main...origin/main
+
+$ terraform fmt -check
+$ terraform validate
+Success! The configuration is valid.
+
+$ terraform plan
+Plan: 3 to add, 0 to change, 0 to destroy.
+
+$ ansible all -m ping
+web-01 | SUCCESS => {"ping": "pong"}
+web-02 | SUCCESS => {"ping": "pong"}
+
+$ docker build -t portfolio:v2 .
+Successfully tagged portfolio:v2
+
+$ docker run -d -p 8080:80 portfolio:v2
+5c27bda183abc017a73438bab24da0b16ef472df62b1c069704a6d8643a0b261
+
+$ curl -fsS localhost:8080/healthz
+ok
+
+$ aws eks list-clusters --output text
+CLUSTERS    demo-eks
+
+$ kubectl config current-context
+demo-eks
+
+$ kubectl get nodes
+NAME       STATUS   ROLES
+worker-1   Ready    &lt;none&gt;
+worker-2   Ready    &lt;none&gt;
+
+$ helm lint ./chart
+1 chart(s) linted, 0 chart(s) failed
+
+$ helm template portfolio ./chart --show-only templates/deployment.yaml | head -5
+---
+# Source: portfolio/templates/deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+
+$ git log -1 --oneline
+8df12c4 Update portfolio image tag to v2
+
+$ argocd app sync portfolio
+Sync Status: Synced to main (8df12c4)
+
+$ kubectl rollout status deploy/portfolio
+deployment "portfolio" successfully rolled out
+
+$ kubectl get pods
+NAME                     READY   STATUS
+portfolio-756b884f-x2k9l   1/1    Running
+portfolio-756b884f-8v4ms   1/1    Running
+
+$ argocd app get portfolio
+Name:          portfolio
+Sync Status:   Synced
+Health Status: Healthy
+
+$ curl -fsS localhost:9090/-/ready
+Prometheus Server is Ready.</pre>
+          <div class="terminal-controls">
+            <span>Simulation</span>
+            <button hidden type="button" data-play>Pause</button>
+            <button hidden type="button" data-all>Show all</button>
+          </div>
+        </div>
+        <div class="about-demos">
+          <figure class="pipeline" aria-labelledby="pipeline-title">
+            <div class="pipeline-heading">
+              <figcaption id="pipeline-title">
+                Cloud deployment pipeline
+              </figcaption>
+              <button
+                type="button"
+                class="pipeline-replay"
+                hidden
+                aria-label="Replay deployment animation"
+              >
+                <span aria-hidden="true">&#8635;</span> Replay
+              </button>
+            </div>
+            <ol class="pipeline-stages">
+              <li>
+                <span class="pipeline-node"
+                  ><svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M10 9v14m0-4c8 0 12-3 12-10" />
+                    <circle cx="10" cy="7" r="3" />
+                    <circle cx="10" cy="25" r="3" />
+                    <circle cx="22" cy="7" r="3" /></svg
+                ></span>
+                <strong>Commit</strong><small>Git</small>
+              </li>
+              <li>
+                <span class="pipeline-node"
+                  ><svg viewBox="0 0 32 32" aria-hidden="true">
+                    <rect x="3" y="5" width="26" height="22" rx="4" />
+                    <path d="m8 12 4 4-4 4m8 0h6" /></svg
+                ></span>
+                <strong>Build</strong><small>Jenkins</small>
+              </li>
+              <li>
+                <span class="pipeline-node"
+                  ><svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path
+                      d="m16 3 12 6v14l-12 6-12-6V9Zm0 26V15M4 9l12 6 12-6M10 6l12 6"
+                    /></svg
+                ></span>
+                <strong>Package</strong><small>Docker</small>
+              </li>
+              <li>
+                <span class="pipeline-node"
+                  ><svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path
+                      d="M9 24H8a6 6 0 0 1-1-12 9 9 0 0 1 17-1 6.5 6.5 0 0 1 1 13h-2M16 26V14m-5 5 5-5 5 5"
+                    /></svg
+                ></span>
+                <strong>Deploy</strong><small>AWS ECS</small>
+              </li>
+            </ol>
+          </figure>
+          <figure class="traffic-demo" aria-labelledby="traffic-title">
+            <figcaption id="traffic-title">Load balancer demo</figcaption>
+            <svg
+              class="traffic-map"
+              viewBox="0 0 420 146"
+              role="img"
+              aria-label="A client sends requests through a load balancer to two EC2 instances in round-robin order."
+            >
+              <defs>
+                <path
+                  id="traffic-a"
+                  pathLength="100"
+                  d="M43 72H219C250 72 250 35 282 35H355"
+                />
+                <path
+                  id="traffic-b"
+                  pathLength="100"
+                  d="M43 72H219C250 72 250 109 282 109H355"
+                />
+              </defs>
+              <g class="traffic-wires">
+                <use href="#traffic-a" />
+                <use href="#traffic-b" />
+              </g>
+              <g class="traffic-signals">
+                <use href="#traffic-a" />
+                <use href="#traffic-b" />
+              </g>
+              <g class="traffic-device">
+                <rect x="23" y="55" width="40" height="32" rx="6" />
+                <path d="m31 64 6 6-6 6m10 0h10" />
+                <rect x="157" y="50" width="44" height="44" rx="10" />
+                <path d="M166 72h8c5 0 5-9 10-9h8m-18 9c5 0 5 9 10 9h8" />
+              </g>
+              <text x="43" y="109">Client</text>
+              <text x="179" y="115">Load balancer</text>
+              <g class="traffic-server">
+                <rect x="320" y="17" width="78" height="36" rx="7" />
+                <circle cx="333" cy="35" r="3" />
+                <text x="364" y="40">EC2 A</text>
+              </g>
+              <g class="traffic-server">
+                <rect x="320" y="91" width="78" height="36" rx="7" />
+                <circle cx="333" cy="109" r="3" />
+                <text x="364" y="114">EC2 B</text>
+              </g>
+            </svg>
+            <div class="traffic-controls">
+              <button type="button" hidden>
+                Send request <span aria-hidden="true">&#8594;</span>
+              </button>
+              <span class="traffic-status" role="status"
+                >Round-robin routing</span
+              >
+            </div>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap section section-with-intro" id="skills">
+        <div class="section-intro">
+          <p class="eyebrow">02 / TOOLKIT</p>
+          <h2>Technical skills</h2>
+          <div class="skill-filter" hidden>
+            <label for="skill-query">Filter skills</label>
+            <input
+              type="search"
+              id="skill-query"
+              placeholder="Try Helm or Linux"
+              aria-controls="skill-results skill-preview"
+            />
+            <span class="skill-count" role="status"></span>
+            <div class="skill-preview" id="skill-preview" hidden>
+              <label class="skill-picker" hidden
+                >Choose a matching skill
+                <select></select>
+              </label>
+              <h3></h3>
+              <p></p>
+              <ol class="skill-steps" aria-label="Example workflow"></ol>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="grid" id="skill-results">
+            <article>
+              <div class="skill-heading">
+                <h3>Cloud (AWS)</h3>
+                <svg
+                  class="skill-diagram"
+                  viewBox="0 0 100 44"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="skill-outline"
+                    d="M26 34a9 9 0 0 1-2-18 13 13 0 0 1 24-5 9 9 0 0 1 9 8"
+                  />
+                  <path
+                    class="skill-trace"
+                    pathLength="1"
+                    d="M25 34h25q9 0 15-9l10-13h12"
+                  />
+                  <circle class="skill-light late" cx="89" cy="12" r="3" />
+                </svg>
+              </div>
+              <ul class="skill-tools">
+                <li
+                  data-use="Run an application on a virtual server in AWS."
+                  data-steps="Choose an image|Launch an instance|Run the application"
+                >
+                  EC2
+                </li>
+                <li
+                  data-use="Keep application data on a block volume attached to an EC2 instance."
+                  data-steps="Create a volume|Attach it to EC2|Write data"
+                >
+                  EBS
+                </li>
+                <li
+                  data-use="Start new EC2 instances from a reusable operating system and software image."
+                  data-steps="Prepare an instance|Create an image|Launch a copy"
+                >
+                  AMI
+                </li>
+                <li
+                  data-use="Give cloud resources their own network with subnets and routes."
+                  data-steps="Define an IP range|Create subnets|Route traffic"
+                >
+                  VPC
+                </li>
+                <li
+                  data-use="Give a workload permission to read only the S3 objects it needs."
+                  data-steps="Assume a role|Evaluate its policy|Allow the read"
+                >
+                  IAM
+                </li>
+                <li
+                  data-use="Store an object in a bucket and retrieve it by its key."
+                  data-steps="Choose a bucket|Upload an object|Read it by key"
+                >
+                  S3
+                </li>
+                <li
+                  data-use="Store versioned container images for later deployment."
+                  data-steps="Build an image|Push to a registry|Pull for deployment"
+                >
+                  ECR
+                </li>
+                <li
+                  data-use="Keep the requested number of container tasks running."
+                  data-steps="Define a task|Start a service|Replace failed tasks"
+                >
+                  ECS
+                </li>
+                <li
+                  data-use="Run a function when a new object arrives in S3."
+                  data-steps="Upload an object|Invoke the function|Process the object"
+                >
+                  Lambda
+                </li>
+                <li
+                  data-use="Route an incoming API request to a backend and return its response."
+                  data-steps="Receive a request|Invoke the backend|Return a response"
+                >
+                  API Gateway
+                </li>
+                <li
+                  data-use="Serve cached content from an edge location near the visitor."
+                  data-steps="Request an asset|Find an edge copy|Serve the asset"
+                >
+                  CloudFront
+                </li>
+                <li
+                  data-use="Direct a domain lookup to the endpoint configured in its DNS record."
+                  data-steps="Look up a domain|Read its DNS record|Return the endpoint"
+                >
+                  Route 53
+                </li>
+                <li
+                  data-use="Keep a stable public IPv4 address when moving a service to another instance."
+                  data-steps="Allocate an address|Associate it|Reassign when needed"
+                >
+                  Elastic IP
+                </li>
+                <li
+                  data-use="Route an HTTP request to a healthy application target."
+                  data-steps="Receive a request|Match a listener rule|Forward to a target"
+                >
+                  ALB
+                </li>
+                <li
+                  data-use="Add or remove EC2 instances as demand changes."
+                  data-steps="Observe demand|Apply a scaling policy|Adjust capacity"
+                >
+                  Auto Scaling
+                </li>
+              </ul>
+            </article>
+            <article>
+              <div class="skill-heading">
+                <h3>CI/CD &amp; IaC</h3>
+                <svg
+                  class="skill-diagram"
+                  viewBox="0 0 100 44"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path class="skill-wire" d="M14 22h71" />
+                  <path class="skill-trace" pathLength="1" d="M14 22h71" />
+                  <g class="skill-outline">
+                    <circle cx="14" cy="22" r="6" />
+                    <circle cx="50" cy="22" r="6" />
+                    <circle cx="85" cy="22" r="7" />
+                  </g>
+                  <path
+                    class="skill-trace late"
+                    pathLength="1"
+                    d="m81 22 3 3 5-6"
+                  />
+                </svg>
+              </div>
+              <ul class="skill-tools">
+                <li
+                  data-use="Run build and test stages after a code change."
+                  data-steps="Receive a commit|Build the project|Run tests"
+                >
+                  Jenkins
+                </li>
+                <li
+                  data-use="Record a version of your changes in the local repository."
+                  data-steps="Edit files|Stage changes|Create a commit"
+                >
+                  Git
+                </li>
+                <li
+                  data-use="Review a proposed code change before merging it."
+                  data-steps="Push a branch|Review a pull request|Merge changes"
+                >
+                  GitHub
+                </li>
+                <li
+                  data-use="Turn infrastructure configuration into cloud resources."
+                  data-steps="Describe resources|Review the plan|Apply changes"
+                >
+                  Terraform
+                </li>
+                <li
+                  data-use="Apply a repeatable configuration to a group of hosts."
+                  data-steps="Select hosts|Run a playbook|Configure services"
+                >
+                  Ansible
+                </li>
+              </ul>
+            </article>
+            <article>
+              <div class="skill-heading">
+                <h3>Containers &amp; Orchestration</h3>
+                <svg
+                  class="skill-diagram"
+                  viewBox="0 0 100 44"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path class="skill-wire" d="M12 37h76" />
+                  <g class="skill-unit">
+                    <rect x="20" y="22" width="27" height="13" rx="2" />
+                    <path d="M26 26v5m6-5v5m6-5v5" />
+                  </g>
+                  <g class="skill-unit next">
+                    <rect x="51" y="22" width="27" height="13" rx="2" />
+                    <path d="M57 26v5m6-5v5m6-5v5" />
+                  </g>
+                  <g class="skill-unit late">
+                    <rect x="35" y="6" width="27" height="13" rx="2" />
+                    <path d="M41 10v5m6-5v5m6-5v5" />
+                  </g>
+                </svg>
+              </div>
+              <ul class="skill-tools">
+                <li
+                  data-use="Run an application and its dependencies in an isolated container."
+                  data-steps="Build an image|Start a container|Serve the application"
+                >
+                  Docker
+                </li>
+                <li
+                  data-use="Start an application and its supporting services together."
+                  data-steps="Define services|Create the network|Start containers"
+                >
+                  Docker Compose
+                </li>
+                <li
+                  data-use="Describe how to build a reusable container image."
+                  data-steps="Choose a base image|Add files and dependencies|Set the start command"
+                >
+                  Dockerfile
+                </li>
+                <li
+                  data-use="Keep application replicas running across cluster nodes."
+                  data-steps="Declare a deployment|Schedule pods|Replace failed pods"
+                >
+                  Kubernetes
+                </li>
+                <li
+                  data-use="Provision a Kubernetes cluster from a saved configuration."
+                  data-steps="Describe the cluster|Provision nodes|Validate the cluster"
+                >
+                  kOps
+                </li>
+                <li
+                  data-use="Ask the Kubernetes API for the current state of application pods."
+                  data-steps="Select a context|Request pod status|Read the results"
+                >
+                  kubectl
+                </li>
+                <li
+                  data-use="Install an application on Kubernetes using a reusable chart."
+                  data-steps="Choose a chart|Apply your values|Install the release"
+                >
+                  Helm
+                </li>
+                <li
+                  data-use="Grant a Kubernetes user or service account a specific set of actions."
+                  data-steps="Define a role|Bind it to an identity|Authorize a request"
+                >
+                  RBAC
+                </li>
+                <li
+                  data-use="Run Kubernetes workloads with an AWS-managed control plane."
+                  data-steps="Create a cluster|Connect compute|Schedule workloads"
+                >
+                  AWS EKS
+                </li>
+              </ul>
+            </article>
+            <article>
+              <div class="skill-heading">
+                <h3>Monitoring</h3>
+                <svg
+                  class="skill-diagram"
+                  viewBox="0 0 100 44"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="skill-wire"
+                    d="M8 10h84M8 22h84M8 34h84M23 6v32m27-32v32m27-32v32"
+                  />
+                  <path
+                    class="skill-trace"
+                    pathLength="1"
+                    d="M8 26h16l6-7 6 10 9-22 9 29 8-15 5 5h21"
+                  />
+                  <circle class="skill-light late" cx="90" cy="26" r="2.8" />
+                </svg>
+              </div>
+              <ul class="skill-tools">
+                <li
+                  data-use="Collect time-series metrics from an application endpoint."
+                  data-steps="Scrape metrics|Store samples|Query a time series"
+                >
+                  Prometheus
+                </li>
+                <li
+                  data-use="Turn a metrics query into a dashboard panel."
+                  data-steps="Connect a data source|Query metrics|Draw the panel"
+                >
+                  Grafana
+                </li>
+                <li
+                  data-use="Group related alerts and send a notification to the right team."
+                  data-steps="Receive alerts|Group and route them|Notify the team"
+                >
+                  Alertmanager
+                </li>
+                <li
+                  data-use="Expose host metrics for collection by Prometheus."
+                  data-steps="Read CPU and disk stats|Expose metrics|Prometheus scrapes"
+                >
+                  Node Exporter
+                </li>
+                <li
+                  data-use="Check whether an endpoint responds from the outside."
+                  data-steps="Probe an endpoint|Measure the response|Expose probe metrics"
+                >
+                  Blackbox Exporter
+                </li>
+                <li
+                  data-use="Alert when an AWS resource metric crosses a threshold."
+                  data-steps="Collect a metric|Evaluate an alarm|Notify the operator"
+                >
+                  CloudWatch
+                </li>
+              </ul>
+            </article>
+            <article>
+              <div class="skill-heading">
+                <h3>Linux</h3>
+                <svg
+                  class="skill-diagram"
+                  viewBox="0 0 100 44"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect
+                    class="skill-outline"
+                    x="14"
+                    y="4"
+                    width="72"
+                    height="36"
+                    rx="5"
+                  />
+                  <path class="skill-wire" d="M14 13h72" />
+                  <path class="skill-trace" pathLength="1" d="m23 20 6 5-6 5" />
+                  <path
+                    class="skill-trace next"
+                    pathLength="1"
+                    d="M36 26h10m4 0h8m4 0h7"
+                  />
+                  <path class="skill-cursor" d="M74 21v10" />
+                </svg>
+              </div>
+              <ul class="skill-tools">
+                <li
+                  data-use="Host a web application on an Ubuntu server."
+                  data-steps="Install packages|Configure the service|Run the application"
+                >
+                  Ubuntu
+                </li>
+                <li
+                  data-use="Manage an enterprise Linux service on Red Hat Enterprise Linux."
+                  data-steps="Install an RPM package|Configure the service|Check its status"
+                >
+                  RHEL
+                </li>
+                <li
+                  data-use="Operate services on an RPM-based Linux system."
+                  data-steps="Install software|Start a service|Inspect its logs"
+                >
+                  CentOS
+                </li>
+                <li
+                  data-use="Set up a Linux desktop for development work."
+                  data-steps="Install tools|Configure the workspace|Run the project"
+                >
+                  Linux Mint
+                </li>
+                <li
+                  data-use="Allocate disk capacity to a logical volume that can grow."
+                  data-steps="Prepare storage|Create a volume group|Allocate a logical volume"
+                >
+                  LVM
+                </li>
+                <li
+                  data-use="Open an encrypted session to administer a remote server."
+                  data-steps="Connect to a host|Authenticate|Open a remote shell"
+                >
+                  SSH
+                </li>
+                <li
+                  data-use="Manage a service and inspect its runtime state."
+                  data-steps="Load the unit|Start the service|Check its status"
+                >
+                  systemd
+                </li>
+                <li
+                  data-use="Run a maintenance script on a recurring schedule."
+                  data-steps="Set a schedule|Trigger the job|Run the script"
+                >
+                  Cron
+                </li>
+                <li
+                  data-use="Synchronize changed files between two locations."
+                  data-steps="Compare files|Transfer changes|Update the destination"
+                >
+                  rsync
+                </li>
+                <li
+                  data-use="Recover a usable copy of data after a loss."
+                  data-steps="Create a backup|Restore the data|Verify the restored copy"
+                >
+                  Backup and restore
+                </li>
+                <li
+                  data-use="Prepare a Linux system with accounts and the software they need."
+                  data-steps="Create an account|Assign permissions|Install packages"
+                >
+                  User and package management
+                </li>
+              </ul>
+            </article>
+            <article>
+              <div class="skill-heading">
+                <h3>Networking &amp; Security</h3>
+                <svg
+                  class="skill-diagram"
+                  viewBox="0 0 100 44"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path class="skill-wire" d="M8 22h27m30 0h27" />
+                  <path class="skill-trace" pathLength="1" d="M8 22h27" />
+                  <path
+                    class="skill-outline"
+                    d="m50 5 14 5v10c0 8-6 15-14 19-8-4-14-11-14-19V10Z"
+                  />
+                  <path
+                    class="skill-trace next"
+                    pathLength="1"
+                    d="m43 21 5 5 9-10"
+                  />
+                  <path class="skill-trace late" pathLength="1" d="M65 22h26" />
+                </svg>
+              </div>
+              <ul class="skill-tools">
+                <li
+                  data-use="Deliver an ordered stream of bytes between two network endpoints."
+                  data-steps="Establish a connection|Exchange segments|Reassemble the stream"
+                >
+                  TCP/IP
+                </li>
+                <li
+                  data-use="Resolve a hostname to an IP address before connecting."
+                  data-steps="Query a resolver|Find the record|Return the IP address"
+                >
+                  DNS
+                </li>
+                <li
+                  data-use="Fetch a web resource using a request and response."
+                  data-steps="Request a URL|Process the request|Return the resource"
+                >
+                  HTTP/HTTPS
+                </li>
+                <li
+                  data-use="Translate a private source address for an outbound connection."
+                  data-steps="Receive a packet|Translate its address|Forward the packet"
+                >
+                  NAT
+                </li>
+                <li
+                  data-use="Forward a packet toward its destination network."
+                  data-steps="Read the destination|Look up the route|Forward to the next hop"
+                >
+                  Routing
+                </li>
+                <li
+                  data-use="Carry traffic between trusted peers through an encrypted tunnel."
+                  data-steps="Identify the peer|Encrypt the packet|Deliver through the tunnel"
+                >
+                  WireGuard VPN
+                </li>
+                <li
+                  data-use="Protect a web connection with an authenticated, encrypted session."
+                  data-steps="Negotiate TLS|Verify the certificate|Exchange encrypted data"
+                >
+                  SSL/TLS
+                </li>
+                <li
+                  data-use="Apply Linux firewall rules to packets passing through a chain."
+                  data-steps="Receive a packet|Match a chain rule|Accept or drop"
+                >
+                  iptables
+                </li>
+                <li
+                  data-use="Manage host firewall access using zones and allowed services."
+                  data-steps="Choose a zone|Allow a service|Apply the policy"
+                >
+                  firewalld
+                </li>
+                <li
+                  data-use="Control connections to an AWS network interface with stateful rules."
+                  data-steps="Receive a connection|Check allowed traffic|Permit a matching flow"
+                >
+                  Security Groups
+                </li>
+                <li
+                  data-use="Filter traffic at an AWS subnet boundary using ordered rules."
+                  data-steps="Cross a subnet boundary|Match the first rule|Allow or deny"
+                >
+                  Network ACLs
+                </li>
+              </ul>
+            </article>
+            <article>
+              <div class="skill-heading">
+                <h3>Web &amp; Scripting</h3>
+                <svg
+                  class="skill-diagram"
+                  viewBox="0 0 100 44"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect
+                    class="skill-outline"
+                    x="11"
+                    y="4"
+                    width="78"
+                    height="36"
+                    rx="5"
+                  />
+                  <path class="skill-wire" d="M11 13h78m-70-5h2m4 0h2" />
+                  <path class="skill-trace" pathLength="1" d="m38 20-7 6 7 6" />
+                  <path
+                    class="skill-trace next"
+                    pathLength="1"
+                    d="m54 18-6 15"
+                  />
+                  <path
+                    class="skill-trace late"
+                    pathLength="1"
+                    d="m61 20 7 6-7 6"
+                  />
+                </svg>
+              </div>
+              <ul class="skill-tools">
+                <li
+                  data-use="Forward a web request to an application as a reverse proxy."
+                  data-steps="Accept a request|Proxy to the app|Return its response"
+                >
+                  Nginx
+                </li>
+                <li
+                  data-use="Serve a website using a configured virtual host."
+                  data-steps="Receive a request|Select a virtual host|Serve the content"
+                >
+                  Apache
+                </li>
+                <li
+                  data-use="Run a Java web application and serve its HTTP responses."
+                  data-steps="Deploy the application|Handle a servlet request|Return a response"
+                >
+                  Tomcat
+                </li>
+                <li
+                  data-use="Automate a repeatable command-line task with a shell script."
+                  data-steps="Read input|Run commands|Report the result"
+                >
+                  Bash
+                </li>
+                <li
+                  data-use="Express Jenkins pipeline stages in a Groovy-based Jenkinsfile."
+                  data-steps="Define stages|Run pipeline steps|Report the build result"
+                >
+                  Groovy
+                </li>
+                <li
+                  data-use="Use a small script to summarize a log file."
+                  data-steps="Read log lines|Count matching entries|Print a summary"
+                >
+                  Python (basic)
+                </li>
+              </ul>
+            </article>
+          </div>
+          <p class="skill-empty" hidden>Try a different tool or category.</p>
+        </div>
+      </section>
+      <section class="wrap section" id="experience">
+        <p class="eyebrow">03 / CAREER</p>
+        <h2>Professional experience</h2>
+        <div class="timeline">
+          <article>
+            <p class="eyebrow">AUG 2025 — PRESENT</p>
+            <h3>Consultant – DevOps Engineer</h3>
+            <p class="company">Resonance Group LLP · Chennai</p>
+            <ul>
+              <li>Provision AWS infrastructure using Terraform and Ansible.</li>
+              <li>Design Jenkins pipelines and deploy Docker applications.</li>
+              <li>Configure Nginx, ALB and infrastructure monitoring.</li>
+              <li>
+                Support production releases, troubleshooting and maintenance.
+              </li>
+            </ul>
+          </article>
+          <article>
+            <p class="eyebrow">MAY 2024 — JUL 2025</p>
+            <h3>Network Engineer</h3>
+            <p class="company">Pace Automation Ltd · Chennai</p>
+            <ul>
+              <li>Administered 20+ production Linux servers.</li>
+              <li>
+                Automated administration using shell scripts, Cron and rsync.
+              </li>
+              <li>
+                Supported Jenkins, Docker, GitHub and AWS EC2 infrastructure.
+              </li>
+              <li>Maintained web servers, networking, backups and security.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="wrap section" id="projects">
+        <div class="project-heading">
+          <div>
+            <p class="eyebrow">04 / SELECTED WORK</p>
+            <h2>Projects</h2>
+          </div>
+          <a class="project-link" href="#gitops">Explore GitOps projects ↓</a>
+        </div>
+        <div class="grid projects">
+          <article>
+            <span class="tag">Resonance Group LLP</span>
+            <h3>AI Chatbot & Automation Platform</h3>
+            <p>
+              Automated builds and container deployments on EC2, configured
+              Nginx and ALB, and supported production releases.
+            </p>
+            <div class="project-flow">
+              <ol class="service-path" aria-label="Build and deployment">
+                <li
+                  data-use="Run build and test stages after a code change."
+                  data-steps="Receive a commit|Build the project|Run tests"
+                >
+                  Jenkins
+                </li>
+                <li
+                  data-use="Run an application and its dependencies in an isolated container."
+                  data-steps="Build an image|Start a container|Serve the application"
+                >
+                  Docker
+                </li>
+                <li
+                  data-use="Run an application on a virtual server in AWS."
+                  data-steps="Choose an image|Launch an instance|Run the application"
+                >
+                  EC2
+                </li>
+              </ol>
+              <details>
+                <summary>Technology stack</summary>
+                <div class="chips">AWS · Jenkins · Docker · Nginx · ALB</div>
+              </details>
+            </div>
+          </article>
+          <article>
+            <span class="tag">Resonance Group LLP</span>
+            <h3>Legal Services Platform</h3>
+            <p>
+              Automated application deployments and supported serverless
+              infrastructure, content delivery and production troubleshooting.
+            </p>
+            <div class="project-flow">
+              <ol class="service-path" aria-label="Serverless request path">
+                <li>Client</li>
+                <li
+                  data-use="Route an incoming API request to a backend and return its response."
+                  data-steps="Receive a request|Invoke the backend|Return a response"
+                >
+                  API Gateway
+                </li>
+                <li
+                  data-use="Run a function when a new object arrives in S3."
+                  data-steps="Upload an object|Invoke the function|Process the object"
+                >
+                  Lambda
+                </li>
+              </ol>
+              <details>
+                <summary>Technology stack</summary>
+                <div class="chips">Lambda · API Gateway · S3 · CloudFront</div>
+              </details>
+            </div>
+          </article>
+          <article>
+            <span class="tag">Pace Automation Ltd</span>
+            <h3>AI Education Platforms</h3>
+            <p>
+              Provisioned AWS infrastructure with Terraform and automated
+              deployments using Jenkins, Docker and Ansible.
+            </p>
+            <div class="project-flow">
+              <ol class="service-path" aria-label="Deployment workflow">
+                <li
+                  data-use="Run build and test stages after a code change."
+                  data-steps="Receive a commit|Build the project|Run tests"
+                >
+                  Jenkins
+                </li>
+                <li
+                  data-use="Run an application and its dependencies in an isolated container."
+                  data-steps="Build an image|Start a container|Serve the application"
+                >
+                  Docker
+                </li>
+                <li>AWS</li>
+              </ol>
+              <details>
+                <summary>Technology stack</summary>
+                <div class="chips">Terraform · Ansible · AWS · Jenkins</div>
+              </details>
+            </div>
+          </article>
+          <article>
+            <span class="tag">PERSONAL PROJECT</span>
+            <h3>DevOps Portfolio</h3>
+            <p>
+              A responsive static website with Docker, Nginx and a GitHub
+              Actions workflow for build validation and GitHub Pages deployment.
+            </p>
+            <div class="project-flow">
+              <ol
+                class="service-path"
+                aria-label="Portfolio publishing workflow"
+              >
+                <li
+                  data-use="Review a proposed code change before merging it."
+                  data-steps="Push a branch|Review a pull request|Merge changes"
+                >
+                  GitHub
+                </li>
+                <li>Actions</li>
+                <li>Pages</li>
+              </ol>
+              <details>
+                <summary>Technology stack</summary>
+                <div class="chips">
+                  HTML · CSS · JavaScript · Docker · CI/CD
+                </div>
+                <a href="https://github.com/aravinthcsa">GitHub profile ↗</a>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="gitops" class="wrap section">
+        <p class="eyebrow">05 / INTERACTIVE DEMO</p>
+        <h2>GitOps deployment pipeline</h2>
+        <p>
+          Simulate the target architecture from commit to cluster. The full
+          pipeline is a design for future integration, not a live production
+          deployment.
+        </p>
+        <div class="console panel">
+          <div class="controls">
+            <button class="primary" id="run">Start</button
+            ><button class="secondary" id="restart">↻ Replay</button
+            ><output id="progress">Ready</output>
+          </div>
+          <progress
+            value="0"
+            max="9"
+            aria-label="Deployment progress"
+          ></progress>
+          <div id="nodes"></div>
+          <div id="inspect" aria-live="polite"></div>
+        </div>
+        <h2>Technology projects</h2>
+        <p>
+          Explore each workflow and its implementation status. Select a card to
+          replay its example.
+        </p>
+        <div id="lab" class="grid"></div>
+      </section>
+      <section class="wrap section" id="credentials">
+        <p class="eyebrow">06 / CREDENTIALS</p>
+        <h2>Certification & education</h2>
+        <div class="grid two">
+          <article>
+            <span class="tag">RED HAT</span>
+            <h3>Red Hat Certified System Administrator</h3>
+            <p>RHCSA · Valid until April 2027</p>
+          </article>
+          <article>
+            <span class="tag">EDUCATION · 2013–2017</span>
+            <h3>B.E. Mechanical Engineering</h3>
+            <p>AVS Engineering College, Salem · Anna University affiliation</p>
+          </article>
+        </div>
+      </section>
+      <section class="wrap section contact" id="contact">
+        <p class="eyebrow">07 / CONTACT</p>
+        <h2>Let's build something reliable.</h2>
+        <p>
+          Open to DevOps, AWS Cloud and Cloud Infrastructure Engineer
+          opportunities.
+        </p>
+        <div class="actions">
+          <a class="primary" href="mailto:aravinthrajcsa@gmail.com"
+            >Email me ↗</a
+          ><a
+            class="secondary"
+            href="https://www.linkedin.com/in/aravinthraj-s-542314382/"
+            >Connect on LinkedIn ↗</a
+          ><button class="secondary" id="copy">Copy email</button>
+        </div>
+        <p id="status" role="status"></p>
+      </section>
+    </main>
+    <footer class="wrap">
+      © <span id="year">2026</span> Aravinthraj S
+      <a href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
